@@ -38,7 +38,7 @@ pull requests wherever you are — they all reach the same place.
 
 ## reading order
 
-1. `essential` — what the compiler is, and the [`aclang`](https://github.com/aclspv/essential/blob/main/docs/aclang.adoc)
+1. `essential` — what the compiler is, and the [`aclang`](https://github.com/aclspv/essential/blob/master/docs/aclang.adoc)
    annotation language it accepts.
 2. `LearnVulkan` — the compiler exercised on real Vulkan code.
 3. `acli` — where the command-line tools will live.
