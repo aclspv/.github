@@ -18,6 +18,18 @@ model selects the Vulkan/shader lane.
 The project is actively developed, and everything here exists to build, test,
 or learn it.
 
+## playground
+
+Try `aclspv` in your browser, no install needed:
+
+**[aclspv.talkischeap.work.gd](https://aclspv.talkischeap.work.gd)** — a static WebAssembly build of
+`essential` (with libclang, SPIRV-Tools and SPIRV-Cross), running entirely on your machine.
+
+- [compile](https://aclspv.talkischeap.work.gd/compile.html) — write annotated C, compile to
+  SPIR-V, and inspect the module (disassembly, words, validation)
+- [vfx](https://aclspv.talkischeap.work.gd/vfx.html) — write a fragment shader, compile it, and
+  run it live on a WebGL2 canvas
+
 ## where the code lives
 
 The home is a self-hosted **Forgejo** at
@@ -31,6 +43,7 @@ pull requests wherever you are — they all reach the same place.
 | repo | what it is | license |
 | --- | --- | --- |
 | [**essential**](https://github.com/aclspv/essential) | the compiler core: C-family + annotations → SPIR-V, strict C90, clang-c frontend, OpenCL Kernel / Vulkan shader lanes | Apache-2.0 WITH LLVM-exception |
+| [**playground**](https://talkischeap.work.gd/aclspv/playground) | the browser playground: `essential` compiled to WebAssembly, with compile/inspect and live WebGL2 pages | GPL-3.0-or-later |
 | [**aclspv**](https://github.com/aclspv/aclspv) | the main project repo | GPL-3.0-or-later |
 | [**acli**](https://github.com/aclspv/acli) | global features for the CLI tools that are to come | GPL-3.0-or-later |
 | [**LearnVulkan**](https://github.com/aclspv/LearnVulkan) | a study project walking through the Vulkan API from the ground up, in the spirit of LearnOpenGL — with `essential` as its shader language | GPL-3.0-or-later |
@@ -40,8 +53,9 @@ pull requests wherever you are — they all reach the same place.
 
 1. `essential` — what the compiler is, and the [`aclang`](https://github.com/aclspv/essential/blob/master/docs/aclang.adoc)
    annotation language it accepts.
-2. `LearnVulkan` — the compiler exercised on real Vulkan code.
-3. `acli` — where the command-line tools will live.
+2. [playground](https://aclspv.talkischeap.work.gd) — see it work in the browser.
+3. `LearnVulkan` — the compiler exercised on real Vulkan code.
+4. `acli` — where the command-line tools will live.
 
 ## support
 
